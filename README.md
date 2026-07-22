@@ -229,9 +229,11 @@ Complete documentation is available here:
 
 Computer Science Student
 
-GitHub: https://github.com/abdullah-umair-atta
-Portfolio: https://github.com/abdullah-umair-atta/MyPortfolio.git
-Linkedin: https://www.linkedin.com/in/abdullah-umair-atta/
+[GitHub](https://github.com/abdullah-umair-atta)
+
+[Portfolio](https://abdullah-umair-atta.github.io/MyPortfolio/)
+
+[Linkedin](https://www.linkedin.com/in/abdullah-umair-atta/)
 
 
 ---
